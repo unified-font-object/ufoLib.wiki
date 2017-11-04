@@ -128,12 +128,9 @@
 - openTypeOS2UnicodeRanges value is not a list of integers
 - openTypeOS2UnicodeRanges member value not in [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95, 96, 97, 98, 99, 100, 101, 102, 103, 104, 105, 106, 107, 108, 109, 110, 111, 112, 113, 114, 115, 116, 117, 118, 119, 120, 121, 122, 123, 124, 125, 126, 127]
 - openTypeOS2VendorID value is not a string
-- openTypeOS2WeightClass value is not a integer
-- openTypeOS2WeightClass member value fails fontInfoOpenTypeOS2WeightClassValidator
-
+- openTypeOS2WeightClass value is not a non-negative integer
 - openTypeOS2WidthClass value is not a integer
-- openTypeOS2WidthClass member value fails fontInfoOpenTypeOS2WidthClassValidator
-
+- openTypeOS2WidthClass member value is not in the range 0 to 9
 - openTypeOS2WinAscent member value is not a non-negative number
 - openTypeOS2WinDescent member value is not a non-negative number
 - openTypeVheaCaretOffset value is not a integer
@@ -146,42 +143,38 @@
 - postscriptBlueScale value is not a number
 - postscriptBlueShift value is not a number
 - postscriptBlueValues value is not a list of integers
-- postscriptBlueValues member value fails fontInfoPostscriptBluesValidator
-
+- postscriptBlueValues contains more than 14 items
+- postscriptBlueValues contains an odd number of items
+- postscriptOtherBlues value is not a list of integers
+- postscriptOtherBlues contains more than 10 items
+- postscriptOtherBlues contains an odd number of items
 - postscriptDefaultCharacter value is not a string
 - postscriptDefaultWidthX value is not a number
 - postscriptFamilyBlues value is not a list of integers
-- postscriptFamilyBlues member value fails fontInfoPostscriptBluesValidator
-
+- postscriptFamilyBlues contains more than 14 items
+- postscriptFamilyBlues contains an odd number of items
 - postscriptFamilyOtherBlues value is not a list of integers
-- postscriptFamilyOtherBlues member value fails fontInfoPostscriptOtherBluesValidator
-
+- postscriptFamilyOtherBlues contains more than 10 items
+- postscriptFamilyOtherBlues contains an odd number of items
 - postscriptFontName value is not a string
 - postscriptForceBold value is not a boolean
 - postscriptFullName value is not a string
 - postscriptIsFixedPitch value is not a boolean
 - postscriptNominalWidthX value is not a number
-- postscriptOtherBlues value is not a list of integers
-- postscriptOtherBlues member value fails fontInfoPostscriptOtherBluesValidator
-
 - postscriptSlantAngle value is not a number
 - postscriptStemSnapH value is not a list of integers
-- postscriptStemSnapH member value fails fontInfoPostscriptStemsValidator
-
+- postscriptStemSnapH value contains more than 12 items
 - postscriptStemSnapV value is not a list of integers
-- postscriptStemSnapV member value fails fontInfoPostscriptStemsValidator
-
+- postscriptStemSnapV value contains more than 12 items
 - postscriptUnderlinePosition value is not a number
 - postscriptUnderlineThickness value is not a number
 - postscriptUniqueID value is not a integer
 - postscriptWeightName value is not a string
-- postscriptWindowsCharacterSet value is not a integer
-- postscriptWindowsCharacterSet member value fails fontInfoPostscriptWindowsCharacterSetValidator
-
+- postscriptWindowsCharacterSet value is not a list of integer
+- postscriptWindowsCharacterSet member value is not in the range 1 to 21
 - styleMapFamilyName value is not a string
 - styleMapStyleName value is not a string
-- styleMapStyleName member value fails fontInfoStyleMapStyleNameValidator
-
+- styleMapStyleName value is not in ["regular", "italic", "bold", "bold italic"]
 - styleName value is not a string
 - trademark value is not a string
 - unitsPerEm member value is not a non-negative number
@@ -190,81 +183,94 @@
 - woffMajorVersion member value is not a non-negative integer
 - woffMetadataCopyright value is not a dict
 - woffMetadataCopyright member value fails fontInfoWOFFMetadataCopyrightValidator
-
 - woffMetadataCredits value is not a dict
 - woffMetadataCredits member value fails fontInfoWOFFMetadataCreditsValidator
-
 - woffMetadataDescription value is not a dict
 - woffMetadataDescription member value fails fontInfoWOFFMetadataDescriptionValidator
-
 - woffMetadataExtensions value is not a list
 - woffMetadataExtensions member value fails fontInfoWOFFMetadataExtensionsValidator
-
 - woffMetadataLicense value is not a dict
 - woffMetadataLicense member value fails fontInfoWOFFMetadataLicenseValidator
-
 - woffMetadataLicensee value is not a dict
 - woffMetadataLicensee member value fails fontInfoWOFFMetadataLicenseeValidator
-
 - woffMetadataTrademark value is not a dict
 - woffMetadataTrademark member value fails fontInfoWOFFMetadataTrademarkValidator
-
 - woffMetadataUniqueID value is not a dict
 - woffMetadataUniqueID member value fails fontInfoWOFFMetadataUniqueIDValidator
-
 - woffMetadataVendor value is not a dict
 - woffMetadataVendor member value fails fontInfoWOFFMetadataVendorValidator
-
 - woffMinorVersion value is not a integer
-- woffMinorVersion member value is not a non-negative integer
-
+- woffMinorVersion value is not a non-negative integer
 - xHeight value is not a number
 - year value is not a integer
 
 
 ## kerning.plist
 
-(to come)
+- data does not conform to the Mapping object
+- key is not a string
+- value does not conform to the Mapping object
+- sub-key is not a string
+- sub-value is not a number
 
 
 ## lib.plist
 
-(to come)
+- data is not a dict
+- key is not a string
+- public.glyphOrder value is not a list
+- item in public.glyphOrder value is not a string
 
 
 ## features.fea
 
-(to come)
+- no errors will be raised
 
 
 ## layercontents.plist
 
-(to come)
+- data is not a list
+- item in list is not a list
+- item in list does not contain two items
+- item in list does not contain only strings
+- directory name in list item is an empty string
+- directory name in list item does not start with "glyphs." and is not "glyphs"
+- no directory exists for the directory name
+- "public.default" is the name for a directory that is not the "glyphs" directory
+- a layer name is used for more than one directory
+- a directory is referenced by more than one layer name
+- default directory is not present
 
 
 ## images/
 
-(to come)
+- file does not begin with the PNG signature
 
 
 ## data/
 
-(to come)
+- no errors will be raised
 
 
 ## glyphs/
 
-(to come)
+- contents.plist doesn't exist (GlyphSet considers it empty)
 
 
 ## glyphs/contents.plist
 
-(to come)
+- data is not a dict
+- key is not a string
+- value is not a string
 
 
 ## glyphs/layerinfo.plist
 
-(to come)
+- data is not a dict
+- key is unknown
+- value for color is not a string
+- value for color is not a string
+- value for lib is not a dict
 
 
 ## glyphs/.glif
